@@ -8,3 +8,5 @@
 
 **Shopping List** è sicura perchè implementa HTTPS, utilizza filtri Java per impedire accessi non autorizzati a risorse private ed utilizza SHA-256 per crittografare le password all’interno del database, accessibile solo alla macchina su cui è in esecuzione.
 
+**Il dimp completo del database è disponibile [qui](https://github.com/mpadovan/shopping-list/blob/master/shoppinglistdbdump.sql)**
+
