@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/mpadovan/shopping-list/master/logo.png)
 # Shopping List 
 ## Introduzione alla programmazione per il web - A.A.2017-2018
 
