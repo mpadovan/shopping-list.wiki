@@ -1,6 +1,6 @@
 * [Funzionalità](https://github.com/mpadovan/shopping-list/wiki/Funzionalit%C3%A0#funzionalit%C3%A0)
      * [Funzionalità sincrone](https://github.com/mpadovan/shopping-list/wiki/Funzionalit%C3%A0#funzionalit%C3%A0-sincrone)
      * [Funzionalità asincrone](https://github.com/mpadovan/shopping-list/wiki/Funzionalit%C3%A0#funzionalit%C3%A0-asincrone)
-* Model
-* Controller
-* View
+* [Model](https://github.com/mpadovan/shopping-list/wiki/Model#model)
+* [Controller](https://github.com/mpadovan/shopping-list/wiki/Controller#controller)
+* [View](https://github.com/mpadovan/shopping-list/wiki/View#view)
